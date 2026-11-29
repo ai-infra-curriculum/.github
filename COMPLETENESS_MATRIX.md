@@ -1,8 +1,8 @@
 # Completeness Matrix: AI Infrastructure Curriculum
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
-**Overall: 94%** across 13 role tracks · 113/120 modules complete · 674/690 exercises solved
+**Overall: 95%** across 13 role tracks · 115/120 modules complete · 674/696 exercises solved
 
 | Role | Level | Modules | Learning | Solutions | Overall | Status |
 |---|---|---|---|---|---|---|
@@ -11,15 +11,15 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | [AI/ML Platform Engineer](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 9/9 | 100% | 100% | `██████████` 100% | Complete |
 | [MLOps Engineer](https://github.com/ai-infra-curriculum/ai-infra-mlops-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
 | [Senior AI Infrastructure Engineer](https://github.com/ai-infra-curriculum/ai-infra-senior-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
-| [AI Inference Engineer](https://github.com/ai-infra-curriculum/ai-infra-inference-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 14/14 | 100% | 84% | `█████████░` 92% | In progress |
+| [AI Inference Engineer](https://github.com/ai-infra-curriculum/ai-infra-inference-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 14/14 | 100% | 76% | `█████████░` 88% | In progress |
 | [AI Infrastructure Performance Engineer](https://github.com/ai-infra-curriculum/ai-infra-performance-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 8/8 | 100% | 100% | `██████████` 100% | Complete |
 | [AI Reliability Engineer (AI SRE)](https://github.com/ai-infra-curriculum/ai-infra-sre-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 14/14 | 100% | 93% | `██████████` 96% | In progress |
 | [AI Infrastructure Team Lead](https://github.com/ai-infra-curriculum/ai-infra-team-lead-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 5/5 | 100% | 100% | `██████████` 100% | Complete |
 | [AI Infrastructure Architect](https://github.com/ai-infra-curriculum/ai-infra-architect-learning/blob/main/COMPLETENESS_MATRIX.md) | L45 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
-| [Principal AI Infrastructure Engineer](https://github.com/ai-infra-curriculum/ai-infra-principal-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L50 | 3/5 | 60% | 100% | `████████░░` 80% | In progress |
+| [Principal AI Infrastructure Engineer](https://github.com/ai-infra-curriculum/ai-infra-principal-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L50 | 5/5 | 100% | 100% | `██████████` 100% | Complete |
 | [Senior AI Infrastructure Architect](https://github.com/ai-infra-curriculum/ai-infra-senior-architect-learning/blob/main/COMPLETENESS_MATRIX.md) | L55 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
 | [Principal AI Infrastructure Architect](https://github.com/ai-infra-curriculum/ai-infra-principal-architect-learning/blob/main/COMPLETENESS_MATRIX.md) | L60 | 0/5 | 0% | 100% | `█████░░░░░` 50% | In progress |
-| **Total** | | **113/120** | | | **94%** | |
+| **Total** | | **115/120** | | | **95%** | |
 
 ## How this is calculated
 
